@@ -1,0 +1,4 @@
+interface:
+  display_name: "Meaningful Tests"
+  short_description: "Design high-signal behavior tests"
+  default_prompt: "Use $meaningful-tests to add focused behavior tests for the recent implementation."
