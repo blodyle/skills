@@ -1,0 +1,7 @@
+interface:
+  display_name: "Seomaxxing"
+  short_description: "SEO, pSEO, and AI-search strategist"
+  default_prompt: "Use $seomaxxing to create an SEO content brief for a product landing page."
+
+policy:
+  allow_implicit_invocation: true

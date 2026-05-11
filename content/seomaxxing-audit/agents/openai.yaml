@@ -1,0 +1,7 @@
+interface:
+  display_name: "Seomaxxing Audit"
+  short_description: "Evidence-first SEO and website audit reports"
+  default_prompt: "Use $seomaxxing-audit to audit this website, build an evidence folder, and create a self-contained HTML strategy report."
+
+policy:
+  allow_implicit_invocation: true
