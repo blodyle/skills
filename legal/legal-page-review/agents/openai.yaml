@@ -1,0 +1,5 @@
+interface:
+  display_name: "Legal Page Review"
+  short_description: "Review SaaS web legal pages"
+  default_prompt: "Use $legal-page-review to review this SaaS web app's legal pages and produce an HTML report."
+
